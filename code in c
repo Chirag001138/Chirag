@@ -151,3 +151,49 @@ int main() {
     printf("%d",i);
 }
         return 0;}
+
+
+
+
+
+//
+
+
+#include<stdio.h>
+void greet();              // function declaration (prototype)
+int square(int n);          // function declaration
+void displayResult(int n, int sq);
+int div(int x,int y){
+    return x/y;
+}
+int main ()
+{ 
+    greet();
+    int num ;
+    printf("Enter a number");
+    scanf("%d",&num);
+    int result = square(num);
+    displayResult(num, result);
+    return 0;
+}
+
+void greet() {
+    printf("Welcome to the Square Calculator!\n");
+}
+
+int square(int n) {
+    return n * n;
+}
+
+void displayResult(int n, int sq) {
+    printf("Square of %d is %d\n", n, sq);
+
+    int x;
+    int y;
+printf("enter two numbers ");
+scanf("%d",&x);
+scanf("%d",&y);
+printf("div = %d",div(x,y));
+}
+
+
